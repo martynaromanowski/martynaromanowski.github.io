@@ -10,6 +10,8 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
 The Hadouken is a gesture-controlled, wearable instrument, inspired by Street Fighter, where a player gathers a ball of energy in their hands and releases it. Our group wanted something eye-catching and interactive that anyone could play with little training.
 
 To **watch a demo**, click the link [here](https://mma.pages.tufts.edu/emid/). 
+
+![Hadouken Concept Sketch](conceptsketch.png)
  
 ### How do you play it?
 The gloves control the notes and volume. The feet add effects via the footboard. The current mode, octave, instrument, and root note can be viewed on the LCD screen on the footboard. 
@@ -31,16 +33,16 @@ The gloves control the notes and volume. The feet add effects via the footboard.
 ### How does it work?
 **Basic Flow:** Sensors -> Arduino Mega -> Max -> Reason -> Audio Output
 
-**Sensors**
+**Sensors:**
 Eight bend sensors track the fingers and a time-of-flight sensor on the left palm measures the distance between the hands. The footboard adds three slide pots and seven buttons.
 
-**Arduino Mega**
+**Arduino Mega:**
 Reads every sensor and sends the values to the computer over USB, 50 times per second.
 
-**Max**
+**Max:**
 Turns the readings into MIDI. Each bend sensor has its own tuned threshold for triggering a note and faster bends play louder. It filters out noise and shifts the notes to match the selected key, octave, and mode. Max also sends the current settings back to Arduino which shows them on the LCD screen. 
 
-**Reason**
+**Reason:**
 Plays the notes through one of the four instruments: a synth pad, fretless bass, vibraphone, or organ.
 
 ### My contributions
