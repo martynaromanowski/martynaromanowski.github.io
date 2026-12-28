@@ -69,7 +69,9 @@ Two of the biggest challenges my group faced:
 - **Result:** the sensors had less strain and more consistent readings and a damaged one could easily be swapped out.
 
 ### Additional Pictures
-<img src="instrument.png" alt="Hadouken Final Product" width="40%">
-<img src="wiring.png" alt="Circuitry" width="40%">
+<div style="display: flex; gap: 4%; align-items: flex-start;">
+  <img src="instrument.png" alt="Hadouken Final Product" style="width: 48%;">
+  <img src="wiring.png" alt="Circuitry" style="width: 48%;">
+</div>
 
 
