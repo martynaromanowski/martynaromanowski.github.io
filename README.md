@@ -51,7 +51,9 @@ I led most of the **Max programming** and connected it to Reason.
 - **Programmed the Max patches** for notes, velocity, volume, panning, sustain, pitch bend, LFO, instrument changes and the LCD screen
 - **Connected Max to Reason** over MIDI and debugged the signal path between them
 - **Chose and refined the four instruments**
-- **Helped build and wire** the gloves 
+- **Helped build and wire** the gloves
+
+![Hadouken Full Max Patch](fullmaxpatch.png)
 
 ### Biggest Challenges
 Two of the biggest challenges my group faced:
@@ -66,6 +68,8 @@ Two of the biggest challenges my group faced:
 - **Fix:** we added flexible 3D-printed (TPU) backings to support the sensors and protect them from the glue's heat; we also replaced the soldered joints with clamp connectors.
 - **Result:** the sensors had less strain and more consistent readings and a damaged one could easily be swapped out.
 
-### Pictures
+### Additional Pictures
+<img src="realinstrument.HEIC" alt="Hadouken Final Product" width="48%">
+<img src="wiring.png" alt="Circuitry" width="48%">
 
 
