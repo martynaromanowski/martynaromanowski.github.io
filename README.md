@@ -36,7 +36,7 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
   <div>
     <h3>Autonomous Lane-Following Robot</h3>
     <p>A robot that follows colored lanes, detects walls, coordinates with a second robot over Wi-Fi, and speeds up when you raise your voice.</p>
-    <p><a href="botdemo.mp4">Watch the demo</a> | <a href="robot.html">Read more</a></p>
+    <p><a href="robot.html#demo">Watch the demo</a> | <a href="robot.html">Read more</a></p>
   </div>
 </div>
 
