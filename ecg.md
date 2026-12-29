@@ -11,9 +11,9 @@ A real-time heartbeat detector built on an STM32 microcontroller
 
 ![ECG Detection](ecg-detection.png)
 
-**Built with:** C, FreeRTOS, STM32L432 Nucleo, AD8232 ECG amplifier, 7-segment display, speaker
-
 This project reads the heart's electrical signal, finds each heartbeat as it happens, beeps, and shows the heart rate in beats per minute (BPM). I built it for an embedded systems lab at Tufts. It's a class project, not a medical device.
+
+**Built with:** C, FreeRTOS, STM32L432 Nucleo, AD8232 ECG amplifier, 7-segment display, speaker
 
 ### How does it work?
 **Basic flow:** Electrodes &rarr; AD8232 amplifier &rarr; STM32 &rarr; display and speaker
