@@ -46,6 +46,7 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
     <h3>FPGA Drum Kit</h3>
     <p>A five-sound drum machine built on an FPGA that lets you play, record, and loop your own beats.</p>
     <p><a href="drumkit.html">Read more</a></p>
+    <p><a href="DrumKit_Video (2).mp4">Watch the demo</a> | <a href="drumkit.html">Read more</a></p>
   </div>
 </div>
 
