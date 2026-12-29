@@ -24,7 +24,7 @@ A real-time modular synthesizer built on an STM32 microcontroller, where players
 ### Robot
 A robot that finds and follows colored lanes, detects walls, and coordinates its route with a second robot over Wi-Fi.
 
-[Read more](robot.md)
+[Watch the demo] | [Read more](robot.md)
 
 ### ECG Heart-Rate Monitor
 
