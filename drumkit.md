@@ -11,9 +11,9 @@ A playable drum machine with recording and looping.
 
 <video src="DrumKit_Video 2.mp4" style="border-radius: 8px;" controls></video>
 
-**Built with:** SystemVerilog, UPduino 3.1 (Lattice iCE40 UP5K FPGA), Python, Audacity, op-amp amplifier, VGA display
-
 This drum kit plays five sounds: cymbal, hi-hat, tom, snare, and kick. You can play freely with the buttons or record a beat for up to about 10 seconds and loop it. I built it with three teammates for Introduction to Digital Electronics at Tufts.
+
+**Built with:** SystemVerilog, UPduino 3.1 (Lattice iCE40 UP5K FPGA), Python, Audacity, op-amp amplifier, VGA display
 
 ### How do you play it?
 
@@ -34,6 +34,7 @@ This drum kit plays five sounds: cymbal, hi-hat, tom, snare, and kick. You can p
 - **Display:** a VGA screen animates the hi-hat, tom, and cymbal when they're hit.
 
 ![Flow chart of the audio process, from WAV file to speaker](drumkit-audio-flow.png)
+<p align="center">*Flow Chart of the Audio Process*</p>
 
 ### My Contributions
 I was responsible for the **audio**, from sound files to speaker.
@@ -49,7 +50,7 @@ My teammates built the looper and the VGA display.
 
 **Getting sound out of the FPGA**
 - **Problem:** we got no sound using I2S or a class-D amplifier.
-- **Fix:** I connected the FPGA directly to the speaker, which showed that the audio itself worked. It played too fast, so I tuned the playback speed by ear until the drums sounded right. It was also too quiet, so I built an amplifier with help from a TA.
+- **Fix:** I connected the FPGA directly to the speaker, which showed that the audio itself worked. It played too fast, so I tuned the playback speed by ear until the drums sounded right. It was also too quiet, so I built an amplifier.
 - **Result:** all five drums played clearly, and the amplifier gave us a volume knob.
 
 **Fitting the sounds in memory**
