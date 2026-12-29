@@ -13,12 +13,12 @@ A real-time digital modular synth built on an STM32 microcontroller.
 
 A modular synth makes sound by connecting small building blocks known as modules, each of which creates or changes the audio in its own way. Ours runs on an STM32 and lets players choose the modules, change their settings, and see the signal on a screen as they place.
 
-Built with: C, Python, STM32 Nucleo, Raspberry Pi, Sensel Morph, OLED display
+**Built with:** C, Python, STM32 Nucleo, Raspberry Pi, Sensel Morph, OLED display
 
 ### How do you play it?
-![Sensel Morph Diagram](senselmorph.png)
-
 The modular synth is played via a Sensel Morph. The synth has three views: **Global** (the whole signal path), **Module** (one module's settings) and **Scope** (the live sound wave).
+
+![Sensel Morph Diagram](senselmorph.png)
 
 Referencing the diagram above:
 
@@ -55,6 +55,7 @@ Referencing the diagram above:
 - **Audio output:** DMA streams the samples to the DAC; while one half of the buffer plays, the processor fills the other half, so the sound doesn't cut out
   
 ![Modular Synth Hardware Diagram](modsynthhardwarediagram.png)
+<p align="center">*Hardware Diagram*</p>
 
 ### The Modules
 Audio moves left to right along the top row of the grid. Modules in the bottom row control the ones above them.
@@ -76,6 +77,7 @@ I led most of the **digital signal processing** in C on the STM32.
 - **Designed a shared structure for the modules** using function pointers, so new types can be added without rewriting the audio engine
 
 ![Modular Synth Software Diagram](modsynthsoftwarediagram.png)
+<p align="center">*Software Diagram*</p>
 
 ### Additional Images
 ![Modular Synth Picture](modsynth.png)
