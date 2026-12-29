@@ -29,7 +29,7 @@ We also added our own feature: **voice-controlled speed**. The robot drives fast
 - **Power:** The robot monitors both battery packs, lights an LED when one is low and stops if it's critically low.
 - **Teamwork:** The robots trade messages like "bluefound" through a WebSocket server, so each knows when to go and when to wait.
 
-[Bot Wiring Schematic](botwiring.png)
+![Bot Wiring Schematic](botwiring.png)
 
 ### My Contributions
 I worked on most of the robot's sensing, movement and navigation.
