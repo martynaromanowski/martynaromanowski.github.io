@@ -54,7 +54,8 @@ I led most of the **Max programming** and connected it to Reason.
 - **Helped build and wire** the gloves
 
 ![Hadouken Full Max Patch](fullmaxpatch.png)
-<p align="center">*Full Max Patch*</p>
+<p align="center"><em>Full Max Patch</em></p>
+
 
 ### Biggest Challenges
 Two of the biggest challenges my group faced:
