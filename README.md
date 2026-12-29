@@ -1,7 +1,3 @@
----
-layout: default
-title: Home
----
 
 <p align="center">
   <a href="#projects">Projects</a> | <a href="#music--sound-design">Music</a> | <a href="#contact">Contact</a>
