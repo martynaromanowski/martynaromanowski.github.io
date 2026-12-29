@@ -6,7 +6,7 @@ title: Everybody Wants to Rule the World
 [← Back to all projects](index.html)
 
 ## Everybody Wants to Rule the World
-*Rebuilding a Tears for Fears song from sine waves*
+Rebuilding a Tears for Fears song from sine waves.
 
 <div class="player" data-title="Everybody Wants to Rule the World"><audio src="everybody.wav" controls></audio></div>
 
