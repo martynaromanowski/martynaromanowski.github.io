@@ -9,7 +9,7 @@ title: Hadouken
 ### Introduction
 A real-time digital modular synth built on an STM32 microcontroller.
 
-<video src="ModularSynthesizerVideo.mp4" controls playsinline style="width: 100%;"></video>
+<video src="ModularSynthesizerVideo.mp4" controls playsinline style="width: 60%;"></video>
 
 A modular synth makes sound by connecting small building blocks known as modules, each of which creates or changes the audio in its own way. Ours runs on an STM32 and lets players choose the modules, change their settings, and see the signal on a screen as they place.
 
