@@ -5,7 +5,8 @@ title: Robot
 
 [← Back to all projects](index.html)
 
-## Introduction
+## Robot
+### Introduction
 A robot that navigates a colored track on its own, works with a partner robot and speeds up when you raise your voice.
 
 <p align="center">
@@ -19,7 +20,7 @@ For our junior design project, my team built a robot that navigates a track by i
 
 We also added our own feature: **voice-controlled speed**. The robot drives faster when you project your voice, then slows back down when you return to a normal volume.
 
-## How does it work?
+### How does it work?
 - **Color sensing:** Red and blue LEDs shine on the floor, and a phototransistor measures the light that bounces back. A calibration mode adjusts for new tracks and lighting.
 - **Wall detection:** An infrared LED and phototransistor detect walls ahead.
 - **Decision-making:** A 13-state state machine on the ESP32-S3 controls each step of the route.
@@ -30,7 +31,7 @@ We also added our own feature: **voice-controlled speed**. The robot drives fast
 
 [Bot Wiring Schematic](botwiring.png)
 
-## My Contributions
+### My Contributions
 I worked on most of the robot's sensing, movement and navigation.
 
 - **Sensing:** developed the color sensing and infrared wall detection
@@ -40,7 +41,7 @@ I worked on most of the robot's sensing, movement and navigation.
 - **Battery management:** built the low-battery warnings and automatic shutoff
 - **CAD:** helped design the 3D-printed chassis and color sensor mount in AutoCAD
 
-## Additional Images
+### Additional Images
 <div style="display: flex; gap: 4%; align-items: flex-start;">
   <img src="bot1.png" alt="Bot Picture 1" style="width: 48%;">
   <img src="bot2.png" alt="Bot Picture 2" style="width: 48%;">
