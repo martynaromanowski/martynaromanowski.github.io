@@ -13,26 +13,32 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
 ---
 
 ## Projects
-### Hadouken
-A wearable instrument inspired by Street Fighter, played by bending your fingers, moving your hands, and gliding your feet across a footboard.
+<div class="project">
+  <img src="hadouken-web.jpg" alt="Hadouken gloves and footboard">
+  <div>
+    <h3>Hadouken</h3>
+    <p>A wearable instrument inspired by Street Fighter, played by bending your fingers, moving your hands, and gliding your feet across a footboard.</p>
+    <p><a href="https://mma.pages.tufts.edu/emid/">Watch the demo</a> | <a href="hadouken.html">Read more</a></p>
+  </div>
+</div>
 
-!["Hadouken Picture"](instrument.png)
+<div class="project">
+  <img src="modsynth.png" alt="Modular synth with its controller and speaker">
+  <div>
+    <h3>Modular Synth</h3>
+    <p>A real-time modular synthesizer built on an STM32 microcontroller, where players patch together oscillators, filters, and envelopes and watch the signal on an OLED screen.</p>
+    <p><a href="ModularSynthesizerVideo.mp4">Watch the demo</a> | <a href="modularsynth.html">Read more</a></p>
+  </div>
+</div>
 
-[Watch the demo](https://mma.pages.tufts.edu/emid/) | [Read more](hadouken.md)
-
-### Modular synth
-A real-time modular synthesizer built on an STM32 microcontroller, where players patch together oscillators, filters, and envelopes and watch the signal on an OLED screen.
-
-!["Modular Synth Picture"](modsynth.png)
-
-[Watch the demo](ModularSynthesizerVideo.mp4) | [Read more](modularsynth.md)
-
-### Robot
-A robot that finds and follows colored lanes, detects walls, and coordinates its route with a second robot over Wi-Fi.
-
-!["Picture of Bot"](bot1.png)
-
-[Watch the demo](botdemo.mp4) | [Read more](robot.md)
+<div class="project">
+  <img src="bot1.png" alt="Lane-following robot">
+  <div>
+    <h3>Autonomous Lane-Following Robot</h3>
+    <p>A robot that follows colored lanes, detects walls, coordinates with a second robot over Wi-Fi, and speeds up when you raise your voice.</p>
+    <p><a href="botdemo.mp4">Watch the demo</a> | <a href="robot.html">Read more</a></p>
+  </div>
+</div>
 
 ### ECG Heart-Rate Monitor
 
