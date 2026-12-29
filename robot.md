@@ -42,15 +42,24 @@ I worked on most of the robot's sensing, movement and navigation.
 - **CAD:** helped design the 3D-printed chassis and color sensor mount in AutoCAD
 
 ### Additional Images
-<div style="display: flex; gap: 4%; align-items: flex-start;">
-  <img src="bot1.png" alt="Bot Picture 1" style="width: 48%;">
-  <img src="bot2.png" alt="Bot Picture 2" style="width: 48%;">
+
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: center;">
+  <div>
+    <img src="bot1.png" alt="Finished robot, first view" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Final robot</em>
+  </div>
+  <div>
+    <img src="bot2.png" alt="Finished robot, second view" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Wiring and sensors</em>
+  </div>
+  <div>
+    <img src="chassis.png" alt="3D model of the robot chassis" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Chassis model</em>
+  </div>
+  <div>
+    <img src="objectmount.png" alt="3D model of the color sensor mount" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Color sensor mount model</em>
+  </div>
 </div>
-
-*Final Bot*
-
-![Bot Chassis Model](chassis.png)
-![Bot Object Detection Mount Model](objectmount.png)
-*3D Models for Chassis and Object Detection Mount*
 
 
