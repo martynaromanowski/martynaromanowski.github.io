@@ -12,7 +12,7 @@ A robot that navigates a colored track on its own, works with a partner robot an
 <p align="center">
   <video src="botdemo.mp4" controls playsinline style="width: 60%;"></video>
 </p>
-*Demo of solo track navigation*
+<p align="center">*Demo of solo track navigation*</p>
 
 **Built with:** ESP32-S3, C++, PlatformIO, custom color and infrared sensors, microphone, WebSockets, AutoCAD, 3D printing
 
