@@ -9,7 +9,7 @@ title: FPGA Drum Kit
 ### Introduction
 A playable drum machine with recording and looping.
 
-<video src="DrumKit_Video (2).mp4" controls playsinline style="display: block; margin: 0 auto; width: 260px; max-width: 100%; border-radius: 8px;"></video>
+<video src="DrumKit_Video 2.mp4" style="border-radius: 8px;" controls></video>
 
 **Built with:** SystemVerilog, UPduino 3.1 (Lattice iCE40 UP5K FPGA), Python, Audacity, op-amp amplifier, VGA display
 
