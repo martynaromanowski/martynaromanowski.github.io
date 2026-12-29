@@ -16,7 +16,7 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
 ### Hadouken
 A wearable instrument inspired by Street Fighter, played by bending your fingers, moving your hands, and gliding your feet across a footboard.
 
-!["Hadouken Picture"](realinstrument.png)
+!["Hadouken Picture"](instrument.png)
 
 [Watch the demo](https://mma.pages.tufts.edu/emid/) | [Read more](hadouken.md)
 
