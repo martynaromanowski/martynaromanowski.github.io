@@ -6,7 +6,7 @@ title: Blue Monday
 [← Back to all projects](index.html)
 
 ## Blue Monday
-My cover of the New Order song
+My cover of the New Order song.
 
 <div class="player" data-title="Blue Monday"><audio src="blue-monday.mp3" controls></audio></div>
 
