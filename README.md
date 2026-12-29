@@ -68,16 +68,16 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
   <div class="player" data-title="Blue Monday"><audio src="blue-monday.mp3" controls></audio></div>
   <div>
     <h3>Blue Monday</h3>
-    <p>My cover of the New Order song, with synth sounds I programmed myself.</p>
+    <p>My cover of the New Order song, rebuilt part by part in Digital Performer with Reason and Kontakt.</p>
     <p><a href="bluemonday.html">Read more</a></p>
   </div>
 </div>
 
 <div class="project">
-  <div class="player" data-title="Everybody Wants to Rule the World"><audio src="everybody.mp3" controls></audio></div>
+  <div class="player" data-title="Everybody Wants to Rule the World"><audio src="everybody.wav" controls></audio></div>
   <div>
     <h3>Everybody Wants to Rule the World</h3>
-    <p>The synth chords from the Tears for Fears song, rebuilt from sine waves with three additive synths in Max.</p>
+    <p>A Tears for Fears song rebuilt from sine waves by a team of three. I designed the synth chords.</p>
     <p><a href="everybody.html">Read more</a></p>
   </div>
 </div>
