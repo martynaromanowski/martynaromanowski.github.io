@@ -10,7 +10,7 @@ title: Robot
 A robot that navigates a colored track on its own, works with a partner robot and speeds up when you raise your voice.
 
 <p align="center">
-  <video src="botdemo.mp4" controls playsinline style="width: 60%;"></video>
+  <video src="botdemo.mp4" controls muted playsinline style="width: 260px; max-width: 100%; border-radius: 8px;"></video>
 </p>
 <p align="center"><em>Demo of solo track navigation</em></p>
 
