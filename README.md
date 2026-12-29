@@ -1,4 +1,14 @@
-[Projects](#projects) | [Music](#music--sound-design) | [Contact](#contact)
+---
+layout: default
+title: Home
+---
+
+<p align="center">
+  <a href="#projects">Projects</a> | <a href="#music--sound-design">Music</a> | <a href="#contact">Contact</a>
+</p>
+
+---
+
 ## About Me
 Hi, I'm Martyna! I am a junior studying electrical engineering with a minor in music engineering at Tufts University, originally from New York City. I like to build devices where hardware meets sound, including electronic instruments, robots, and embedded systems. I also enjoy music recording and production.
 
