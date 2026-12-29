@@ -9,7 +9,9 @@ title: FPGA Drum Kit
 ### Introduction
 A playable drum machine with recording and looping.
 
-<video src="DrumKit_Video 2.mp4" style="border-radius: 8px;" controls></video>
+<p align="center">
+  <video src="drumkit-demo.mp4" controls playsinline style="width: 80%; border-radius: 8px;"></video>
+</p>
 
 This drum kit plays five sounds: cymbal, hi-hat, tom, snare, and kick. You can play freely with the buttons or record a beat for up to about 10 seconds and loop it. I built it with three teammates for Introduction to Digital Electronics at Tufts.
 
