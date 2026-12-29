@@ -41,6 +41,15 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
 </div>
 
 <div class="project">
+  <img src="drumkit.jpg" alt="FPGA drum kit on a breadboard with labeled buttons and a speaker">
+  <div>
+    <h3>FPGA Drum Kit</h3>
+    <p>A five-sound drum machine built on an FPGA that lets you play, record, and loop your own beats.</p>
+    <p><a href="drumkit.html">Read more</a></p>
+  </div>
+</div>
+
+<div class="project">
   <img src="ecg-thumb.png" alt="ECG signal with three detected heartbeats and their heart rates">
   <div>
     <h3>ECG Heart-Rate Monitor</h3>
