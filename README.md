@@ -85,4 +85,4 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
 ---
 
 ## Contact
-[Email](martyna.romanowski@tufts.edu) | [LinkedIn](www.linkedin.com/in/martynarom)
+[Email](mailto:martyna.romanowski@tufts.edu) | [LinkedIn](https://www.linkedin.com/in/martynarom)
