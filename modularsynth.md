@@ -55,7 +55,8 @@ Referencing the diagram above:
 - **Audio output:** DMA streams the samples to the DAC; while one half of the buffer plays, the processor fills the other half, so the sound doesn't cut out
   
 ![Modular Synth Hardware Diagram](modsynthhardwarediagram.png)
-<p align="center">*Hardware Diagram*</p>
+<p align="center"><em>Hardware Diagram</em></p>
+
 
 ### The Modules
 Audio moves left to right along the top row of the grid. Modules in the bottom row control the ones above them.
@@ -77,7 +78,7 @@ I led most of the **digital signal processing** in C on the STM32.
 - **Designed a shared structure for the modules** using function pointers, so new types can be added without rewriting the audio engine
 
 ![Modular Synth Software Diagram](modsynthsoftwarediagram.png)
-<p align="center">*Software Diagram*</p>
+<p align="center"><em>Software Diagram</em></p>
 
 ### Additional Images
 ![Modular Synth Picture](modsynth.png)
