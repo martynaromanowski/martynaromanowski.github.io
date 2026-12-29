@@ -45,7 +45,7 @@ Turns the readings into MIDI. Each bend sensor has its own tuned threshold for t
 **Reason:**
 Plays the notes through one of the four instruments: a synth pad, fretless bass, vibraphone, or organ.
 
-### My contributions
+### My Contributions
 I led most of the **Max programming** and connected it to Reason.
 
 - **Programmed the Max patches** for notes, velocity, volume, panning, sustain, pitch bend, LFO, instrument changes and the LCD screen
