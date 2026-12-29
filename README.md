@@ -5,7 +5,7 @@ Hi, I'm Martyna! I am a junior studying electrical engineering with a minor in m
 I am currently looking for a summer 2027 internship in audio engineering/hardware.
 
 # My Projects
-## Hadouken
+<!-- ## Hadouken
 ### Introduction
 The Hadouken is a gesture-controlled, wearable instrument, inspired by Street Fighter, where a player gathers a ball of energy in their hands and releases it. Our group wanted something eye-catching and interactive that anyone could play with little training.
 
@@ -72,7 +72,7 @@ Two of the biggest challenges my group faced:
 <div style="display: flex; gap: 4%; align-items: flex-start;">
   <img src="instrument.png" alt="Hadouken Final Product" style="width: 48%;">
   <img src="wiring.png" alt="Circuitry" style="width: 48%;">
-</div>
+</div> -->
 
 
 
