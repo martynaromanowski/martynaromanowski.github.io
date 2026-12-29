@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Autonomous Lane-Following Robot
+title: Robot
 ---
 
 [← Back to all projects](index.html)
@@ -46,8 +46,8 @@ I worked on most of the robot's sensing, movement and navigation.
 
 *Final Bot*
 
-[Bot Chassis Model](chassis.png)
-[Bot Object Detection Mount Model](objectmount.png)
+![Bot Chassis Model](chassis.png)
+![Bot Object Detection Mount Model](objectmount.png)
 *3D Models for Chassis and Object Detection Mount*
 
 
