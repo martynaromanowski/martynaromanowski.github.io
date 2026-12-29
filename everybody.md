@@ -20,12 +20,12 @@ Two teammates and I recreated this song using additive synthesis, which builds a
 2. Set the level and envelope of 14 sine waves. The higher ones fade sooner, so each note starts bright and turns warm.
 3. Recorded D4, A4, and C5 separately, then combined them in Audacity.
 
-![My settings on the 14-oscillator additive synth](chords-synth.png)
+![My settings on the 14-oscillator additive synth](chords-synth_1.png)
 
 ### How close did I get?
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: center;">
-  <div><img src="spectrum-original.png" alt="Frequency spectrum of the original chords" style="width: 100%;"><br><em>Original</em></div>
-  <div><img src="spectrum-mine.png" alt="Frequency spectrum of my recreated chords" style="width: 100%;"><br><em>My version</em></div>
+  <div><img src="spectrum-original_1.png" alt="Frequency spectrum of the original chords" style="width: 100%;"><br><em>Original</em></div>
+  <div><img src="spectrum-mine_1.png" alt="Frequency spectrum of my recreated chords" style="width: 100%;"><br><em>My version</em></div>
 </div>
 
 - **What matched:** the main notes, the energy in the midrange, and how the high frequencies drop off (about 10-11 dB per octave).
