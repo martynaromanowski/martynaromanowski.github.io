@@ -40,9 +40,14 @@ I am currently looking for a summer 2027 internship in audio engineering/hardwar
   </div>
 </div>
 
-### ECG Heart-Rate Monitor
-
-[Read more](robot.md)
+<div class="project">
+  <img src="ecg-thumb.png" alt="ECG signal with three detected heartbeats and their heart rates">
+  <div>
+    <h3>ECG Heart-Rate Monitor</h3>
+    <p>A real-time monitor on an STM32 that finds each heartbeat in an ECG signal, beeps, and displays the heart rate.</p>
+    <p><a href="ecg.html">Read more</a></p>
+  </div>
+</div>
 
 ### 
 ---
