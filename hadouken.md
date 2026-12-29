@@ -31,7 +31,7 @@ The gloves control the notes and volume. The feet add effects via the footboard.
 - **To change the mode**, increment or decrement using the blue buttons. 
 
 ### How does it work?
-**Basic Flow:** Sensors -> Arduino Mega -> Max -> Reason -> Audio Output
+**Basic Flow:** Sensors &rarr; Arduino Mega &rarr; Max &rarr; Reason &rarr; Audio Output
 
 **Sensors:**
 Eight bend sensors track the fingers and a time-of-flight sensor on the left palm measures the distance between the hands. The footboard adds three slide pots and seven buttons.
