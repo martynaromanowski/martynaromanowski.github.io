@@ -9,7 +9,7 @@ title: Hadouken
 ### Introduction
 A real-time digital modular synth built on an STM32 microcontroller.
 
-<video src="ModularSynthesizerVideo.mp4" controls playsinline style="width: 60%;"></video>
+<video src="ModularSynthesizerVideo.mp4" controls playsinline style="display: block; margin: 0 auto; width: 260px; max-width: 100%; border-radius: 8px;"></video>
 
 A modular synth makes sound by connecting small building blocks known as modules, each of which creates or changes the audio in its own way. Ours runs on an STM32 and lets players choose the modules, change their settings, and see the signal on a screen as they place.
 
@@ -47,7 +47,7 @@ Referencing the diagram above:
 ![Global View Diagram](globalviewdiagram.png)
 
 ### How does it work?
-**Basic Flow** Sensel Morph &rarr; Raspberry Pi &rarr; STM32 &rarr; speaker
+**Basic Flow:** Sensel Morph &rarr; Raspberry Pi &rarr; STM32 &rarr; speaker
 
 - **Sensel Morph:** a touch controller that sends each press and knob turn as MIDI over USB
 - **Raspberry Pi:** filters those messages with a Python script and passes them to the STM32 over UART
