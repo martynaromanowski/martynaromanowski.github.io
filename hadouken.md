@@ -70,7 +70,7 @@ Two of the biggest challenges my group faced:
 
 ### Additional Pictures
 <div style="display: flex; gap: 4%; align-items: flex-start;">
-  <img src="instrument.png" alt="Hadouken Final Product" style="width: 48%;">
+  <img src="hadouken-web.jpg" alt="Hadouken Final Product" style="width: 48%;">
   <img src="wiring.png" alt="Circuitry" style="width: 48%;">
 </div>
 
