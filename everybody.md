@@ -16,9 +16,9 @@ title: Everybody Wants to Rule the World
 Two teammates and I recreated this song using additive synthesis, which builds a sound by adding sine waves together. We each took one part: I made the **synth chords**, and my teammates made the bass and guitar melody.
 
 ### How I made the chords
-1. **Studied the original:** I used Audacity to see which frequencies were loudest and how the sound changed over time.
-2. **Designed the sound:** I set the level and envelope of 14 sine waves. The higher ones fade sooner, so each note starts bright and turns warm.
-3. **Built the chord:** I recorded D4, A4, and C5 separately, then combined them in Audacity.
+1. Used Audacity to see which frequencies were loudest and how the sound changed over time.
+2. Set the level and envelope of 14 sine waves. The higher ones fade sooner, so each note starts bright and turns warm.
+3. Recorded D4, A4, and C5 separately, then combined them in Audacity.
 
 ![My settings on the 14-oscillator additive synth](chords-synth.png)
 
