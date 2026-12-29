@@ -13,7 +13,7 @@ A wearable instrument inspired by Street Fighter, played by bending your fingers
 ### Modular synth
 A real-time modular synthesizer built on an STM32 microcontroller, where players patch together oscillators, filters and envelopes and watch the signal on an OLED screen.
 
-[Watch the demo] | [Read more](modularsynth.md)
+[Watch the demo](ModularSynthesizerVideo.mp4) | [Read more](modularsynth.md)
 
 ---
 
