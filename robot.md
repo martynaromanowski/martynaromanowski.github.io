@@ -5,7 +5,7 @@ title: Robot
 
 [← Back to all projects](index.html)
 
-## Robot
+## Autonomous Lane-Following Robot
 ### Introduction
 A robot that navigates a colored track on its own, works with a partner robot and speeds up when you raise your voice.
 
