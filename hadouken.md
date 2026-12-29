@@ -54,6 +54,7 @@ I led most of the **Max programming** and connected it to Reason.
 - **Helped build and wire** the gloves
 
 ![Hadouken Full Max Patch](fullmaxpatch.png)
+<p align="center">*Full Max Patch*</p>
 
 ### Biggest Challenges
 Two of the biggest challenges my group faced:
@@ -69,9 +70,15 @@ Two of the biggest challenges my group faced:
 - **Result:** the sensors had less strain and more consistent readings and a damaged one could easily be swapped out.
 
 ### Additional Pictures
-<div style="display: flex; gap: 4%; align-items: flex-start;">
-  <img src="hadouken-web.jpg" alt="Hadouken Final Product" style="width: 48%;">
-  <img src="wiring.png" alt="Circuitry" style="width: 48%;">
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; text-align: center;">
+  <div>
+    <img src="hadouken-web.jpg" alt="Hadouken Final Product" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Final robot</em>
+  </div>
+  <div>
+    <img src="wiring.png" alt="Circuitry" style="width: 100%; height: 260px; object-fit: cover;">
+    <em>Wiring and sensors</em>
+  </div>
 </div>
 
 
